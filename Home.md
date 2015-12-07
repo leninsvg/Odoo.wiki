@@ -10,3 +10,7 @@ https://github.com/idu-bogota/curso-taller-openerp
 Libro Odoo(Openerp)
 https://doc.odoo.com/es/book/
 
+
+Documentación Odoo V8
+https://www.odoo.com/documentation/8.0/
+
