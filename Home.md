@@ -1,1 +1,12 @@
-Welcome to the Odoo wiki!
+Bibliografia
+
+Implementación del Odoo con Eclipse y Templates
+Instalar y configurar Eclipse para trabajar con OpenERP
+http://angelmoya.es/blog/openerp/instalar-y-configurar-eclipse-para-trabajar-con-openerp/
+
+Curso-Taller Odoo v8.0
+https://github.com/idu-bogota/curso-taller-openerp
+
+Libro Odoo(Openerp)
+https://doc.odoo.com/es/book/
+
