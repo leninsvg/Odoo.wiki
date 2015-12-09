@@ -14,3 +14,6 @@ https://doc.odoo.com/es/book/
 Documentación Odoo V8
 https://www.odoo.com/documentation/8.0/
 
+
+https://www.dropbox.com/home/TECSINFO_SI/Instaladores
+
