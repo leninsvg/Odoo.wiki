@@ -1,4 +1,4 @@
-# Bibliografia
+## Bibliografia
 
 Implementación del Odoo con Eclipse y Templates
 Instalar y configurar Eclipse para trabajar con OpenERP
