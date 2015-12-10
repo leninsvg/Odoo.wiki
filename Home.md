@@ -21,3 +21,5 @@ https://www.dropbox.com/home/TECSINFO_SI/Instaladores
 Cómo escribir una prueba unitaria
 https://github.com/odoo-ecuador/odoo-ecuador/wiki/Pruebas-Unitarias
 
+http://192.168.10.8/redmine/projects/odoo_prd/wiki/_Requisitos_de_Instalaci%C3%B3n_Odoo_
+
