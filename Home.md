@@ -17,3 +17,7 @@ https://www.odoo.com/documentation/8.0/
 
 https://www.dropbox.com/home/TECSINFO_SI/Instaladores
 
+
+Cómo escribir una prueba unitaria
+https://github.com/odoo-ecuador/odoo-ecuador/wiki/Pruebas-Unitarias
+
