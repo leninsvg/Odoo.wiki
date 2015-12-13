@@ -1,3 +1,7 @@
+# Indice
+
+## 1. [Instalación Odoo V8](https://github.com/Leningsv/Odoo/wiki/Instalaci%C3%B3n-OdooV8)
+
 ## Instalación Odoo V8
 
 ### Pasos
