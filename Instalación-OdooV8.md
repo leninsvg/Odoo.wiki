@@ -49,7 +49,7 @@
 
 ### Pasos
 
-#### Instalar PyDeb
+#### Instalación PyDeb y XML
 
 1. Abra el Eclipse e ingresar  **Help > Install New Software**, y escriba http://pydev.org/updates
 
