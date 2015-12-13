@@ -10,11 +10,11 @@
 
 `sudo apt-get upgrade`
 
-Comandos para la instalación del **Eclipce**
+3. Comandos para la instalación del **Eclipce**
 
 `sudo apt-get install eclipse pgadmin3`
 
-Comandos para la instalación del **Odoo**
+4. Comandos para la instalación del **Odoo**
 
 `sudo su`
 
