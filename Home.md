@@ -2,19 +2,19 @@
 
 ### Pasos
 
-* Descargar el instalar ubuntu http://mirror.espoch.edu.ec/ubuntu-releases/14.04.3/ubuntu-14.04.3-server-amd64.iso
+1. Descargar el instalar ubuntu http://mirror.espoch.edu.ec/ubuntu-releases/14.04.3/ubuntu-14.04.3-server-amd64.iso
 
-* Digite los siguientes comandos para actualizar la versión del Ubuntu.
+2. Digite los siguientes comandos para actualizar la versión del Ubuntu.
 
  `sudo apt-get update`
 
  `sudo apt-get upgrade`
 
-* Comandos para la instalación del **Eclipse**
+3. Comandos para la instalación del **Eclipse**
 
  `sudo apt-get install eclipse pgadmin3`
 
-* Comandos para la instalación del **Odoo**
+4. Comandos para la instalación del **Odoo**
 
  `sudo su`
 
