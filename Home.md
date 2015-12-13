@@ -10,7 +10,7 @@
 
 `sudo apt-get upgrade`
 
-3. Comandos para la instalación del **Eclipce**
+3. Comandos para la instalación del **Eclipse**
 
 `sudo apt-get install eclipse pgadmin3`
 
