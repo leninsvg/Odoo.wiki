@@ -49,6 +49,11 @@
 
 ### Pasos
 
+
+
+
+
+
 ## Bibliografia
 
 Implementación del Odoo con Eclipse y Templates
