@@ -1,3 +1,35 @@
+## Instalación Odoo V8
+
+### Pasos
+
+1. Descargar el instalar ubuntu http://mirror.espoch.edu.ec/ubuntu-releases/14.04.3/ubuntu-14.04.3-server-amd64.iso
+
+2. Digite los siguientes comandos para actualizar la versión del Ubuntu.
+
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
+Comandos para la instalación del **Eclipce**
+
+`sudo apt-get install eclipse pgadmin3`
+
+Comandos para la instalación del **Odoo**
+
+`sudo su`
+
+`mkdir /var/lib/odoo`
+
+`wget -O - https://nightly.odoo.com/odoo.key | apt-key add -`
+
+`echo "deb http://nightly.odoo.com/8.0/nightly/deb/ ./" >> /etc/apt/sources.list`
+
+`apt-get update`
+
+`apt-get install odoo`
+
+`apt-get install -f`
+
 ## Bibliografia
 
 Implementación del Odoo con Eclipse y Templates
@@ -22,4 +54,3 @@ Cómo escribir una prueba unitaria
 https://github.com/odoo-ecuador/odoo-ecuador/wiki/Pruebas-Unitarias
 
 http://192.168.10.8/redmine/projects/odoo_prd/wiki/_Requisitos_de_Instalaci%C3%B3n_Odoo_
-
