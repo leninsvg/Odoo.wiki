@@ -30,6 +30,24 @@
 
  `apt-get install -f`
 
+
+5. Detenemos temporalmente el servicio de Odoo V8
+
+ `sudo update-rc.d odoo disable`
+
+ `sudo /etc/init.d/odoo stop`
+
+6. Creación del usuario para la base de datos odoo con clave odoo
+
+ ` sudo su postgres`
+
+ `createuser -d -S -R odoo`
+
+ `psql -c "ALTER USER odoo WITH PASSWORD 'odoo';"`
+
+## Configuración del Eclipse
+
+
 ## Bibliografia
 
 Implementación del Odoo con Eclipse y Templates
