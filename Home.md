@@ -6,29 +6,29 @@
 
 * Digite los siguientes comandos para actualizar la versión del Ubuntu.
 
-`sudo apt-get update`
+ `sudo apt-get update`
 
-`sudo apt-get upgrade`
+ `sudo apt-get upgrade`
 
 * Comandos para la instalación del **Eclipse**
 
-`sudo apt-get install eclipse pgadmin3`
+ `sudo apt-get install eclipse pgadmin3`
 
 * Comandos para la instalación del **Odoo**
 
-`sudo su`
+ `sudo su`
 
-`mkdir /var/lib/odoo`
+ `mkdir /var/lib/odoo`
 
-`wget -O - https://nightly.odoo.com/odoo.key | apt-key add -`
+ `wget -O - https://nightly.odoo.com/odoo.key | apt-key add -`
 
-`echo "deb http://nightly.odoo.com/8.0/nightly/deb/ ./" >> /etc/apt/sources.list`
+ `echo "deb http://nightly.odoo.com/8.0/nightly/deb/ ./" >> /etc/apt/sources.list`
 
-`apt-get update`
+ `apt-get update`
 
-`apt-get install odoo`
+ `apt-get install odoo`
 
-`apt-get install -f`
+ `apt-get install -f`
 
 ## Bibliografia
 
