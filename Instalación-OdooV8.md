@@ -61,17 +61,17 @@
 
 3. Abra el Eclipse e ingrese a **Run > Run Configurations**.
 
-La siguiente imagen se apunta nuestro proyecto "OdooV8" y hacia el lugar del servidor de odoo. 
+ La siguiente imagen se apunta nuestro proyecto "OdooV8" y hacia el lugar del servidor de odoo. 
 
-![Configuracion Eclipse](https://cloud.githubusercontent.com/assets/13632034/11957723/61aabff4-a891-11e5-92a6-648aa4be35e8.PNG)
+ ![Configuracion Eclipse](https://cloud.githubusercontent.com/assets/13632034/11957723/61aabff4-a891-11e5-92a6-648aa4be35e8.PNG)
 
-En esta imagen se tiene el comando para que se ejecute nuestro modulo.
-* **-r**  usuario para conectarse a PostgreSQL
-* **-w**  clave para conectarse a PostgreSQL
-* **--addons-path** direccion del proyecto. si este proyecto esta vacía dará un error, este proyecto deberá contener como mínimo un modulo para su correcta ejecución
-* **-i** nombre del modulo a ser probado. ("Solo va en caso de haber implementado pruebas unitarias")
+ En esta imagen se tiene el comando para que se ejecute nuestro modulo.
+ * **-r**  usuario para conectarse a PostgreSQL
+ * **-w**  clave para conectarse a PostgreSQL
+ * **--addons-path** direccion del proyecto. si este proyecto esta vacía dará un error, este proyecto deberá contener  como mínimo un modulo para su correcta ejecución
+ * **-i** nombre del modulo a ser probado. ("Solo va en caso de haber implementado pruebas unitarias")
 
-![Configuracion Eclipse 1](https://cloud.githubusercontent.com/assets/13632034/11957735/6dd610f8-a891-11e5-9bf7-b63719714a68.PNG)
+ ![Configuracion Eclipse 1](https://cloud.githubusercontent.com/assets/13632034/11957735/6dd610f8-a891-11e5-9bf7-b63719714a68.PNG)
 
 ## Bibliografia
 
