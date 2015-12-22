@@ -59,7 +59,7 @@
 
  _En esta sección filtre XML y  seleccione para instalar **Eclipse XML Editors and Tools**_
 
-La siguiente imagen se apunta nuestro proyecto "OdooV8" hacia el servidor de odoo. 
+La siguiente imagen se apunta nuestro proyecto "OdooV8" y hacia el lugar del servidor de odoo. 
 
 ![Configuracion Eclipse](https://cloud.githubusercontent.com/assets/13632034/11957723/61aabff4-a891-11e5-92a6-648aa4be35e8.PNG)
 
