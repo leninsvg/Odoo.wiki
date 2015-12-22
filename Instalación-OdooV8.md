@@ -60,6 +60,10 @@
  _En esta sección filtre XML y  seleccione para instalar **Eclipse XML Editors and Tools**_
 
 
+![Configuracion Eclipse](https://cloud.githubusercontent.com/assets/13632034/11957723/61aabff4-a891-11e5-92a6-648aa4be35e8.PNG)
+
+![Configuracion Eclipse 1](https://cloud.githubusercontent.com/assets/13632034/11957735/6dd610f8-a891-11e5-9bf7-b63719714a68.PNG)
+
 ## Bibliografia
 
 Implementación del Odoo con Eclipse y Templates
