@@ -59,8 +59,15 @@
 
  _En esta sección filtre XML y  seleccione para instalar **Eclipse XML Editors and Tools**_
 
+La siguiente imagen se apunta nuestro proyecto "OdooV8" hacia el servidor de odoo. 
 
 ![Configuracion Eclipse](https://cloud.githubusercontent.com/assets/13632034/11957723/61aabff4-a891-11e5-92a6-648aa4be35e8.PNG)
+
+En esta imagen se tiene el comando para que se ejecute nuestro modulo.
+* **-r**  usuario para conectarse a PostgreSQL
+* **-w**  clave para conectarse a PostgreSQL
+* **--addons-path** direccion del proyecto. si este proyecto esta vacía dará un error, este proyecto deberá contener como mínimo un modulo para su correcta ejecución
+* **-i** nombre del modulo a ser probado. ("Solo va en caso de haber implementado pruebas unitarias")
 
 ![Configuracion Eclipse 1](https://cloud.githubusercontent.com/assets/13632034/11957735/6dd610f8-a891-11e5-9bf7-b63719714a68.PNG)
 
