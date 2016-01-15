@@ -1,0 +1,1 @@
+http://useopenerp.com/v8/model/account-account#pagetop
