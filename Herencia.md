@@ -150,7 +150,7 @@ https://github.com/Bachaco-ve/formacion-bachaco/blob/master/capitulo_iii_herenci
 
 ## Resultado del codigo
 
-![selection_001](https://cloud.githubusercontent.com/assets/13632034/12395061/74619bc6-bdcd-11e5-87dc-9fabd989abb1.png)
+![Resulatdo Imagen]([selection_001](https://cloud.githubusercontent.com/assets/13632034/12395061/74619bc6-bdcd-11e5-87dc-9fabd989abb1.png))
 
 ### Herencia   Extendiendo la Funcionalidad de las Aplicaciones Existentes
 https://github.com/Bachaco-ve/formacion-bachaco/blob/master/capitulo_iii_herencia.md
