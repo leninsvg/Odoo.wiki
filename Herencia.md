@@ -55,7 +55,7 @@
 
 *Codigo Resultante*
 
-<pre>
+`
 <record model="ir.ui.view" id="nombre_gol_company_inherit">
     <field name="name">nombre.gol.company.inherit</field>
     <field name="model">res.company</field>
@@ -74,7 +74,7 @@
 	    </page>
     </field>
 </record>
-</pre>
+`
 
 4. Una vez que tenemos la vista heredada nesesitamos de un menu para acceder a ella para lo cual utilizamos lo siguiente:
 
