@@ -1,5 +1,5 @@
-`<record model="ir.ui.view" id="nombre_modelo_inherit">
-
+`
+<record model="ir.ui.view" id="nombre_modelo_inherit">
     <field name="name">nombre.modelo.inherit</field>
     <!-- El objeto debe ser el del padre ya que vamos a heredar la vista de este ejemplo: res.company -->
     <field name="model">objeto heredado</field>
