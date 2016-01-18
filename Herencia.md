@@ -1,6 +1,5 @@
 
-`<record model="ir.ui.view" id="nombre_modelo_inherit">`
-
+`<record model="ir.ui.view" id="nombre_modelo_inherit">
     <field name="name">nombre.modelo.inherit</field>
     <!-- El objeto debe ser el del padre ya que vamos a heredar la vista de este ejemplo: res.company -->
     <field name="model">objeto heredado</field>
@@ -16,9 +15,9 @@
            <attribute name='invisible'>1</attribute> 
         </page>
     </field>
-</record>
+</record>`
 
-`<record model="ir.ui.view" id="nombre_modelo_inherit">`
+`<record model="ir.ui.view" id="nombre_modelo_inherit">
     <field name="name">nombre.modelo.inherit</field>
     <!-- El objeto debe ser el del padre ya que vamos a heredar la vista de este ejemplo: res.company -->
     <field name="model">objeto heredado</field>
@@ -34,7 +33,7 @@
            <attribute name='invisible'>1</attribute> 
         </page>
     </field>
-</record>
+</record>`
 
 
 3. partienedo de esto procedemos a heredar una vista teniendo en cuenta los siguientes aspectos.
@@ -55,8 +54,7 @@
 
 *Codigo Resultante*
 
-`
-<record model="ir.ui.view" id="nombre_gol_company_inherit">
+`<record model="ir.ui.view" id="nombre_gol_company_inherit">
     <field name="name">nombre.gol.company.inherit</field>
     <field name="model">res.company</field>
     <field name="type">form</field>
@@ -73,13 +71,11 @@
 		<attribute name='invisible'>1</attribute> 
 	    </page>
     </field>
-</record>
-`
+</record>`
 
 4. Una vez que tenemos la vista heredada nesesitamos de un menu para acceder a ella para lo cual utilizamos lo siguiente:
 
-`
-<record id='action_modulo' model='ir.actions.act_window'>
+`<record id='action_modulo' model='ir.actions.act_window'>
     <field name="name">Modulo</field>
     <field name="res_model">res.company</field>
     <field name="view_mode">form</field>
@@ -94,8 +90,7 @@
 
 5. Finalmente el codigo resultante quedaria de la siguiente manera:
 
-`
-<?xml version="1.0" encoding="UTF-8"?>
+`<?xml version="1.0" encoding="UTF-8"?>
 <openerp>
     <data>
         <record model="ir.ui.view" id="nombre_gol_company_inherit">
@@ -116,7 +111,6 @@
             </page>
 	    </field>
 	</record>
-
 	<record id='action_modulo' model='ir.actions.act_window'>
             <field name="name">Modulo</field>
             <field name="res_model">res.company</field>
@@ -129,8 +123,7 @@
 				<menuitem id="menu_modulo_sub_prueba" sequence="1"
 						  parent="menu_modulo_sub" action="action_modulo" />
     </data>
-</openerp>
-`
+</openerp>`
 
 
 ### Pueden descargar un ejemplo a travez del siguiente link
