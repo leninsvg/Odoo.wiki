@@ -145,10 +145,10 @@ https://github.com/Bachaco-ve/formacion-bachaco/blob/master/capitulo_iii_herenci
 
 
 
-## Pueden descargar un ejemplo a travez del siguiente link
+### Pueden descargar un ejemplo a travez del siguiente link
 [HerenciaVistaNueva.zip](https://github.com/Leningsv/Odoo/files/94568/HerenciaVistaNueva.zip)
 
-## Resultado del codigo
+### Resultado del codigo
 
 ![Resultado Herencia](https://cloud.githubusercontent.com/assets/13632034/12395061/74619bc6-bdcd-11e5-87dc-9fabd989abb1.png)
 
