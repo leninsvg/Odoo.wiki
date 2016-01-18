@@ -78,7 +78,7 @@
 
 4. Una vez que tenemos la vista heredada nesesitamos de un menu para acceder a ella para lo cual utilizamos lo siguiente:
 
-<pre>
+`
 <record id='action_modulo' model='ir.actions.act_window'>
     <field name="name">Modulo</field>
     <field name="res_model">res.company</field>
@@ -90,11 +90,11 @@
 	<menuitem name="Sub Modulo" id="menu_modulo_sub" sequence="1" parent="menu_modulo" />
 		<menuitem id="menu_modulo_sub_prueba" sequence="1"
 				  parent="menu_modulo_sub" action="action_modulo" />
-</pre>
+`
 
 5. Finalmente el codigo resultante quedaria de la siguiente manera:
 
-<pre>
+`
 <?xml version="1.0" encoding="UTF-8"?>
 <openerp>
     <data>
@@ -130,19 +130,7 @@
 						  parent="menu_modulo_sub" action="action_modulo" />
     </data>
 </openerp>
-</pre>
-
-h3. *Resultado :)*
-
-!Selection_001.png!
-
-Para la implementacion de este ejemplo se a adjuntado un codigo en la descripcion del tutorial
-Para mayor informacion adjunto el siguiente link:
-https://github.com/Bachaco-ve/formacion-bachaco/blob/master/capitulo_iii_herencia.md
-
-
-
-
+`
 
 
 ### Pueden descargar un ejemplo a travez del siguiente link
