@@ -1,8 +1,8 @@
 # Indice
 
-## 1. [Instalación Odoo V8](https://github.com/Leningsv/Odoo/wiki/Instalaci%C3%B3n-OdooV8)
+### 1. [Instalación Odoo V8](https://github.com/Leningsv/Odoo/wiki/Instalaci%C3%B3n-OdooV8)
 
-## 2. [Herencia](https://github.com/Leningsv/Odoo/wiki/Herencia---Extendiendo-la-Funcionalidad-de-las-Aplicaciones-Existentes)
+### 2. [Herencia](https://github.com/Leningsv/Odoo/wiki/Herencia---Extendiendo-la-Funcionalidad-de-las-Aplicaciones-Existentes)
 
 ## Instalación Odoo V8
 
