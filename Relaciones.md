@@ -1,5 +1,9 @@
 https://github.com/idu-bogota/curso-taller-openerp/tree/odoo-v8/lecciones/07
 
+## Relaciones One2many y Many2one
+
+https://github.com/idu-bogota/curso-taller-openerp/tree/odoo-v8/lecciones/07
+
 ## Relacion one2one
 
 Para implementar esta relacion se nesesita de dos cosas la primera un la herencia _inherits y segundo un campo Many2one quedando de la siguiente manera:
