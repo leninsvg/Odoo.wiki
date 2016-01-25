@@ -1,1 +1,0 @@
-https://github.com/idu-bogota/curso-taller-openerp/tree/odoo-v8/lecciones/07
