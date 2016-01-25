@@ -33,5 +33,8 @@ Nota: En este caso para el rec solo cambie el atributo codigo, el resto de atrib
 
 ### Ejemplos de Crud en Odoo
 
+Implementación de la API de Odoo Utilizando Metaclases y Decoradores
+http://poncesoft.blogspot.com/2015/05/api-odoo-metaclases-y-decodarores.html
+
 https://github.com/odoo/odoo/blob/52484b0132ee3e0063dd67cc3c2eb434f99f5db8/addons/account_check_printing/account_journal.py#L39
 Welcome to the Odoo wiki!
