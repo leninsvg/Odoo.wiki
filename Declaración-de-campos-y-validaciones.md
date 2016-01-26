@@ -26,5 +26,49 @@ La sintaxis para realizar una validación es la siguiente:
 
 **Mesage**= Mensage en caso del error
 
+### @api.constrains
+
+para realizar estas validaciones se necesitara los siguiente:
+
+Importar la siguiente libreria:
+
+    from openerp.exceptions import ValidationError
+
+Utilizar el los decoradores
+
+    @api.one
+    @api.constrains('identificationNumber')
+
+En el siguiente ejemplo se podrá visualizar de una manera mas clara su uso:
+
+    @api.one
+    @api.constrains('identificationNumber')
+    def ValidateIdentification(self):        
+        identificationTypeService=GolIdentificationTypeService()
+
+        if(identificationTypeService.ValidateIdentificationSize(self.env['gol.identification.type'],
+                                                            int(self.identificationType.id),
+                                                            str(self.identificationNumber)) == False):
+            raise ValidationError('La longitud ingresada en el número de identificación es incorrecta')
+
+        if(identificationTypeService.ValidateIdentificationType(self.env['gol.identification.type'],
+                                                            int(self.identificationType.id),
+                                                            str(self.identificationNumber)) == False):
+            raise ValidationError('Verifique el número de identificación ingrezado. Contiene Números o Caracteres')
+
+Por medio del decorador **@api.constrains('fieldName','fieldName1')** se especifica los campos a ser validados.
+
+En la función se especifica las operaciones de la validacion, por ejemplo:
+
+    @api.one
+    @api.constrains('fecha_publicacion','fecha_compra')
+    def _check_fechas(self):
+        present = datetime.now()
+        if self.fecha_compra and self.fecha_compra > present:
+            raise ValidationError("Fecha de compra incorrecta")
+        if self.fecha_publicacion and self.fecha_publicacion > present:
+            raise ValidationError("Fecha de publicación incorrecta")
+
+Por medio del raise **ValidationError('mesage')** se da el mensage de la validacion.
 
 https://github.com/idu-bogota/curso-taller-openerp/tree/odoo-v8/lecciones/04
