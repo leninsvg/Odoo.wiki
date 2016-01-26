@@ -19,8 +19,11 @@ La sintaxis para realizar una validación es la siguiente:
        _sql_constraints = [('Name','operation(fieldName)','Mesage'),]
 
 **Name**= se especifica el nombre que se quiera dar a la validación.
+
 **Operation**= se especifica la operación que en el caso del ejemplo es unique con el caul vamos a validar que no se inserten registros duplicados.
+
 **fielName**= campo a ser validado
+
 **Mesage**= Mensage en caso del error
 
 
