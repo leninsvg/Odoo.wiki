@@ -1,4 +1,4 @@
-### Filtrar Valores desde la vista de un formulario
+### Filtrar Valores desde el xml de un formulario
 
 Para el filtro de valores desde una vista se debe estableser el dominio, no importa si se trata de una campo Many2one en este tipo de busqueda se podra acceder filtrar los campos del field many2one
  
