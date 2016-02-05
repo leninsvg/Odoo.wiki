@@ -1,3 +1,5 @@
+### ProgrammingError: relation "account_invoice_report" does not exist
+
 En caso de tener un error similar al siguiente 
 
 		Traceback (most recent call last):
