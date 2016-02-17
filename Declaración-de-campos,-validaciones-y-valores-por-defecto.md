@@ -71,4 +71,18 @@ En la función se especifica las operaciones de la validacion, por ejemplo:
 
 Por medio del raise **ValidationError('mesage')** se da el mensage de la validacion.
 
+
+
+### Valores por defecto
+
+	@api.model
+	def _def_currency(self):
+		«  » » Search for Currency TND by default
+		«  » »
+		currency_obj= self.env['res.company']
+		currency = currency_obj.search([('currency_id','=','TND')], limit=1)
+		if currency:
+		return currency[0].id
+		return False
+
 https://github.com/idu-bogota/curso-taller-openerp/tree/odoo-v8/lecciones/04
