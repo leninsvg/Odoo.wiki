@@ -87,17 +87,17 @@ Por medio del raise **ValidationError('mesage')** se da el mensage de la validac
 
 
         def on_change_cours_id(self,cr, uid, ids,examen_id,salle_de_classe_id,cours_id,aca_id,context=None):
-	    context=context or {}
-	    note_ids = []
-	    value = {}
-	    if ids:
-	old_note_ids = self.pool.get('schoolem.note_evaluation').search(cr, uid,[('evaluation_id','in',ids)])
-		self.pool.get('schoolem.note_evaluation').unlink(cr, uid, old_note_ids)
-	    etudiant_ids = []
-	    #search for etudiant_ids with the conditions examen_id,salle_de_classe_id,cours_id,aca_id etc
-	    for etud_id in etudiant_ids:
-		note_ids.append((0,0,{'name':0,'etudiant_id':etud_id}))
-	    value.update(note_ids=note_ids)
-	    return {'value':value}
+		context=context or {}
+		note_ids = []
+		value = {}
+	    	if ids:
+			old_note_ids = self.pool.get('schoolem.note_evaluation').search(cr, uid,[('evaluation_id','in',ids)])
+			self.pool.get('schoolem.note_evaluation').unlink(cr, uid, old_note_ids)
+	        etudiant_ids = []
+	        #search for etudiant_ids with the conditions examen_id,salle_de_classe_id,cours_id,aca_id etc
+	        for etud_id in etudiant_ids:
+			note_ids.append((0,0,{'name':0,'etudiant_id':etud_id}))
+		value.update(note_ids=note_ids)
+		return {'value':value}
 
 https://github.com/idu-bogota/curso-taller-openerp/tree/odoo-v8/lecciones/04
