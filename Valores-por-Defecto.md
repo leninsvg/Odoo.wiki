@@ -51,18 +51,18 @@ value: en el value van los datos a ser registrados en la BDD
 
 En este ejemplo insertamos valores en el campo apportionment. Para lo cual:
 
-1. Cargamos los valores que queremos insertar
+**Cargamos los valores que queremos insertar**
 
-    `auxAccount=self.env['account.account'].browse(account_id)`
-    `auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)`
+    auxAccount=self.env['account.account'].browse(account_id)
+    auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)
 
-2. Asignamos a nuestro campo los valores cargados
+**Asignamos a nuestro campo los valores cargados**
 
-    `values['apportionment']=auxApportionment.id`
+    values['apportionment']=auxApportionment.id
 
-3. Retornamos el resultado a la BDD
+**Retornamos el resultado a la BDD**
 
-    `return {'value': values, 'domain':domain}`
+    return {'value': values, 'domain':domain}
 
 ### Cargar valores por defecto desde una campo a otro si son de objetos diferentes.
 
@@ -98,19 +98,19 @@ values['auxItemApportionment']=auxAuxItemApportionment.id
         values['value']=auxItem.value       
         return {'value': values, 'domain':domain}
 
-1. Cargamos los valores a insertar
+**Cargamos los valores a insertar**
 
-      `auxAccount=self.env['account.account'].browse(account_id)`
-      `auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)`
-      `auxItemCenterCost=self.env['gol.item.center.cost'].search([['idItemCenterCost', '=',auxAccount.apportionment.id]])`
+      auxAccount=self.env['account.account'].browse(account_id)
+      auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)
+      auxItemCenterCost=self.env['gol.item.center.cost'].search([['idItemCenterCost', '=',auxAccount.apportionment.id]])
 
  En mi caso voya insertar varios valores asi que tengo que cargar todo esto
 
-2. Creamos los objetos o armamos una estructura que nos permita la creacion del objeto:
+**Creamos los objetos o armamos una estructura que nos permita la creacion del objeto:**
 
  Con esto creo un objeto
 
-    `auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})`
+    auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})
 
  Con la siguiente funcion definimos la creacion e insercion de datos en un objeto, Para en la cual defino parametros que paso. Esto se da ya que el objeto a ser creado contiene otro objeto el cual tengo que llenar
 
@@ -127,19 +127,16 @@ values['auxItemApportionment']=auxAuxItemApportionment.id
         values['value']=auxItem.value       
         return {'value': values, 'domain':domain}
 
-3. Creamos el objeto
- Ejemplo:
+**Creamos el objeto**
+
     auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})
 
-4. Seteamos valores por defecto a los campos del objeto
- Ejemplo:
+**Seteamos valores por defecto a los campos del objeto**
 
     for item in auxItemCenterCost:       
         self.insertarItems(auxAuxItemApportionment.id, item.value, item.centerCost.id)                       `
     values['auxItemApportionment']=auxAuxItemApportionment.id
 
-5. Retornamos los registros a la BDD
-
- Ejemplo:
+**Retornamos los registros a la BDD**
 
     return {'value': values, 'domain':domain}
