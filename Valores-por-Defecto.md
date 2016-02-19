@@ -128,15 +128,16 @@ values['auxItemApportionment']=auxAuxItemApportionment.id
         return {'value': values, 'domain':domain}
 
 3. Creamos el objeto
-
-    `auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})`
+ Ejemplo:
+    auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})
 
 4. Seteamos valores por defecto a los campos del objeto
-
-    `for item in auxItemCenterCost:       `
-        `self.insertarItems(auxAuxItemApportionment.id, item.value, item.centerCost.id)                       `
-    `values['auxItemApportionment']=auxAuxItemApportionment.id`
+ Ejemplo:
+    for item in auxItemCenterCost:       
+        self.insertarItems(auxAuxItemApportionment.id, item.value, item.centerCost.id)                       `
+    values['auxItemApportionment']=auxAuxItemApportionment.id
 
 5. Retornamos los registros a la BDD
+ Ejemplo:
 
-    `return {'value': values, 'domain':domain}`
+    return {'value': values, 'domain':domain}
