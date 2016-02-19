@@ -133,11 +133,13 @@ values['auxItemApportionment']=auxAuxItemApportionment.id
 
 4. Seteamos valores por defecto a los campos del objeto
  Ejemplo:
+
     for item in auxItemCenterCost:       
         self.insertarItems(auxAuxItemApportionment.id, item.value, item.centerCost.id)                       `
     values['auxItemApportionment']=auxAuxItemApportionment.id
 
 5. Retornamos los registros a la BDD
+
  Ejemplo:
 
     return {'value': values, 'domain':domain}
