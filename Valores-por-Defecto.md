@@ -100,19 +100,19 @@ values['auxItemApportionment']=auxAuxItemApportionment.id
 
 1. Cargamos los valores a insertar
 
-    auxAccount=self.env['account.account'].browse(account_id)
-    auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)            
-    auxItemCenterCost=self.env['gol.item.center.cost'].search([['idItemCenterCost', '=', auxAccount.apportionment.id]])
+      auxAccount=self.env['account.account'].browse(account_id)
+      auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)
+      auxItemCenterCost=self.env['gol.item.center.cost'].search([['idItemCenterCost', '=',auxAccount.apportionment.id]])
 
-En mi caso voya insertar varios valores asi que tengo que cargar todo esto
+ En mi caso voya insertar varios valores asi que tengo que cargar todo esto
 
 2. Creamos los objetos o armamos una estructura que nos permita la creacion del objeto:
 
-Con esto creo un objeto
+ Con esto creo un objeto
 
     auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})
 
-Con la siguiente funcion definimos la creacion e insercion de datos en un objeto, Para en la cual defino parametros que paso. Esto se da ya que el objeto a ser creado contiene otro objeto el cual tengo que llenar
+ Con la siguiente funcion definimos la creacion e insercion de datos en un objeto, Para en la cual defino parametros que paso. Esto se da ya que el objeto a ser creado contiene otro objeto el cual tengo que llenar
 
     @api.multi
     def insertarItems(self,auxId,auxValue,auxIdCenterCost):
