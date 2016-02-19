@@ -53,16 +53,16 @@ En este ejemplo insertamos valores en el campo apportionment. Para lo cual:
 
 1. Cargamos los valores que queremos insertar
 
-    auxAccount=self.env['account.account'].browse(account_id)
-    auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)
+    `auxAccount=self.env['account.account'].browse(account_id)`
+    `auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)`
 
 2. Asignamos a nuestro campo los valores cargados
 
-    values['apportionment']=auxApportionment.id
+    `values['apportionment']=auxApportionment.id`
 
 3. Retornamos el resultado a la BDD
 
-    return {'value': values, 'domain':domain}
+    `return {'value': values, 'domain':domain}`
 
 ### Cargar valores por defecto desde una campo a otro si son de objetos diferentes.
 
@@ -100,9 +100,9 @@ values['auxItemApportionment']=auxAuxItemApportionment.id
 
 1. Cargamos los valores a insertar
 
-      auxAccount=self.env['account.account'].browse(account_id)
-      auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)
-      auxItemCenterCost=self.env['gol.item.center.cost'].search([['idItemCenterCost', '=',auxAccount.apportionment.id]])
+      `auxAccount=self.env['account.account'].browse(account_id)`
+      `auxApportionment=self.env['gol.apportionment'].browse(auxAccount.apportionment)`
+      `auxItemCenterCost=self.env['gol.item.center.cost'].search([['idItemCenterCost', '=',auxAccount.apportionment.id]])`
 
  En mi caso voya insertar varios valores asi que tengo que cargar todo esto
 
@@ -110,7 +110,7 @@ values['auxItemApportionment']=auxAuxItemApportionment.id
 
  Con esto creo un objeto
 
-    auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})
+    `auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})`
 
  Con la siguiente funcion definimos la creacion e insercion de datos en un objeto, Para en la cual defino parametros que paso. Esto se da ya que el objeto a ser creado contiene otro objeto el cual tengo que llenar
 
@@ -129,14 +129,14 @@ values['auxItemApportionment']=auxAuxItemApportionment.id
 
 3. Creamos el objeto
 
-    auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})
+    `auxAuxItemApportionment=self.env['gol.aux.item.apportionment'].create({})`
 
 4. Seteamos valores por defecto a los campos del objeto
 
-    for item in auxItemCenterCost:       
-        self.insertarItems(auxAuxItemApportionment.id, item.value, item.centerCost.id)                       
-    values['auxItemApportionment']=auxAuxItemApportionment.id
+    `for item in auxItemCenterCost:       `
+        `self.insertarItems(auxAuxItemApportionment.id, item.value, item.centerCost.id)                       `
+    `values['auxItemApportionment']=auxAuxItemApportionment.id`
 
 5. Retornamos los registros a la BDD
 
-    return {'value': values, 'domain':domain}
+    `return {'value': values, 'domain':domain}`
