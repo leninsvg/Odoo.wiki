@@ -42,5 +42,38 @@ Para el filtro de valores desde una vista se debe estableser el dominio, no impo
 
 Como se puede apreciar aqui se esta filtrando a las cuentas de tipo movimiento para que sean desplegadas en la vista
 
+### Definir un dominio en un campo Many2One
+
+Parra llenar poner un dominio a un elemneto many2one se tienen que utilizar una lista, a traves de la cual se realizara una busqueda para nuestro dominio
+
+        @api.multi
+        def onchange_get_organizer_account(self,auxType):
+        if auxType:
+            ids=self.env['gol.organizer.account'].search([['organizerType', '=', auxType]])
+            auxIds=[]    
+            for item in ids:
+                auxIds.append(item.id) 
+            print ids
+            print auxIds
+            return {'domain':{'organizerAccount':[('id','in',auxIds)]}}  
+        @api.onchange('organizerAccount','code')
+        def getCode(self):
+        if self.organizerAccount:
+            self.code=self.organizerAccount.code
+
+Para empesar itilizare un objeto en el cual gurdamos los objetos que querramos desplegar en nuestro elemento many2one
+
+        ids=self.env['gol.organizer.account'].search([['organizerType', '=', auxType]])
+
+Como resultado de la busqeuda tendresmo una lista e objetos. en este punto yo solo nesesitos los ids pero para estableser un dominio
+odoo solo adminite una busqueda por listas. Por lo cual me creo una lista y la lleno con los Ids mi busqueda
+
+            auxIds=[]    
+            for item in ids:
+                auxIds.append(item.id)
+
+Una ves que ya tengo la lista de id retorno el dominio, en el cual digo los id de organizer account que esten en la lista auxIds
+
+            return {'domain':{'organizerAccount':[('id','in',auxIds)]}}
 
 https://github.com/idu-bogota/curso-taller-openerp/tree/odoo-v8/lecciones/05
