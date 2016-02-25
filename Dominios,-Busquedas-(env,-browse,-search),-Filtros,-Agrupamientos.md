@@ -44,7 +44,7 @@ Como se puede apreciar aqui se esta filtrando a las cuentas de tipo movimiento p
 
 ### Definir un dominio en un campo Many2One
 
-Parra llenar poner un dominio a un elemneto many2one se tienen que utilizar una lista, a traves de la cual se realizara una busqueda para nuestro dominio
+Parra llenar poner un dominio a un elemneto many2one se tienen que utilizar una lista, la cual contendra nuestro dominio. Recordar que en un dominio es un conjunto de atributos los cuales se apuntan se definen un una búsqueda. En otras palabras con el dominio se define un filtro. 
 
         @api.multi
         def onchange_get_organizer_account(self,auxType):
