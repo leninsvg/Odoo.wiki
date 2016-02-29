@@ -1,3 +1,7 @@
+### Bug Saldo en 0 Odoo
+
+Esto se debe al orden de instalacion. En el cual se debe de instalar primero
+
 ### ProgrammingError: relation "account_invoice_report" does not exist
 
 En caso de tener un error similar al siguiente 
