@@ -1,6 +1,9 @@
 ### Bug Saldo en 0 Odoo
 
-Esto se debe al orden de instalacion. En el cual se debe de instalar primero
+Esto se debe al orden de instalacion. En el cual se debe de instalar en el siguiente oreden:
+
+ 1. Modulo Gestion de Ventas
+ 2. Modulo Contabilidad y Finanzas
 
 ### ProgrammingError: relation "account_invoice_report" does not exist
 
