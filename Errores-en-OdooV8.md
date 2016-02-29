@@ -1,4 +1,4 @@
-### Bug Saldo en 0 Odoo
+### Bug Factura-Saldo(Due Amount) en 0 Odoo
 
 Esto se debe al orden de instalacion. En el cual se debe de instalar en el siguiente orden:
 
