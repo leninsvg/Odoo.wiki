@@ -1,6 +1,6 @@
 ### Bug Saldo en 0 Odoo
 
-Esto se debe al orden de instalacion. En el cual se debe de instalar en el siguiente oreden:
+Esto se debe al orden de instalacion. En el cual se debe de instalar en el siguiente orden:
 
  1. Modulo Gestion de Ventas
  2. Modulo Contabilidad y Finanzas
