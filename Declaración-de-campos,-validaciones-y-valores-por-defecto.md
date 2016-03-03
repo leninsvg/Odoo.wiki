@@ -124,7 +124,7 @@ En el siguiente ejemplo se muestra como poner valores por defecto a un campo. Pa
 
 Para poder seterar valores por defecto es nesesario  pasar dos parametro en la funcion **def default_get(self, vals):** 
 
-La siguiente linea indica que los valores por defecto van ser asignados a los valores del objeto actual. Para esto se utiliza la palabra reservada **super('Nombre de la clase',self)**
+La siguiente linea indica que los valores por defecto van ser asignados a los valores del objeto actual. Para esto se utiliza la palabra reservada **super('Nombre de la clase actual',self)**
  
       res = super(res_partner, self).default_get(vals) 
 
