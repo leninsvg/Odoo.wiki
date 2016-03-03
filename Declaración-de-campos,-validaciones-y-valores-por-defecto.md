@@ -100,4 +100,46 @@ Por medio del raise **ValidationError('mesage')** se da el mensage de la validac
 		value.update(note_ids=note_ids)
 		return {'value':value}
 
+## Valores por defecto 
+
+http://odootechnical.com/overriding-default_get-method-in-odoo-8/
+
+En el siguiente ejemplo se muestra como poner valores por defecto a un campo. Para esto se utiliza el decorador
+**@api.model** En el siguiente ejemplo muestro un ejemplo:
+
+    from openerp import models,api
+    class res_partner(models.Model):
+    _inherit = 'res.partner'
+ 
+    @api.model
+    def default_get(self, vals):
+        res = super(res_partner, self).default_get(vals) 
+        res.update({
+                   'country_id':'New Value', # Many2one field
+                   'city': 'Gandhinagar',
+                   'website': 'www.odootechnical.com',
+                   'email' : 'contact@odootechnical.com'
+                  })
+        return res
+
+Para poder seterar valores por defecto es nesesario  pasar dos parametro en la funcion **def default_get(self, vals):** 
+
+la siguiente linea indica que los valores por defecto vana ser asignados a los valores del objeto actual
+ 
+      res = super(res_partner, self).default_get(vals) 
+
+Una ves que se idicamos el objeto a que tendra los valores por defecto es nesesario poner los valores nuevos.
+
+                res.update({
+                   'country_id':'New Value', # Many2one field
+                   'city': 'Gandhinagar',
+                   'website': 'www.odootechnical.com',
+                   'email' : 'contact@odootechnical.com'
+                  })
+
+Finalmente como paso final retornamos el resultado o los valores actualizados.
+        
+          return res
+
+
 https://github.com/idu-bogota/curso-taller-openerp/tree/odoo-v8/lecciones/04
