@@ -172,7 +172,7 @@ Segido de esto me construyo una lista en la cual insertare el arreglo de objetos
             ingreso es un array'''
             listItemOrganizerAccount.append((0,0,{'auxType':item.id}))
 
-Teniendo en cuenta esto armamos la lista pero ojo aqui tendran un problema ya que una lista no admite datos multiples, es decir de enteros que son los 0 y diccionarios que son {}, Por tal motivo se adjunta una convercion interna en la lista a una rreglo esto lo hago con (). Una ves que tenemos esto ya tendremos una lista con una estructura bien definida.
+Teniendo en cuenta esto armamos la lista pero ojo aqui tendran un problema ya que una lista no admite datos multiples, es decir de enteros que son los **0** y diccionarios que son **{}**, Por tal motivo se adjunta una convercion interna en la lista a una rreglo esto lo hago con **()**. Una ves que tenemos esto ya tendremos una lista con una estructura bien definida.
 
 Una vez que tenemos todo esto es hora de llenar mi elemento, para esto utilizare:
 
