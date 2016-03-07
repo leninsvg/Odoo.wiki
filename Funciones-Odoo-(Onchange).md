@@ -43,4 +43,4 @@ Aqui se construye el metodo. En este metodo se tiene que construir un arreglo, p
 
 Una ves que tenemos nuestos arreglos asignamos valores a los campos para que retornen dinamicamente. **values['amount']=context["amount"]*auxValue/100**
 
-Finalmente retornamos el resultado a la vista. return {'value': values, 'domain':domain}
+Finalmente retornamos el resultado a la vista. **return {'value': values, 'domain':domain}**
