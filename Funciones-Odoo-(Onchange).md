@@ -16,7 +16,7 @@ Primeramente en el decorador se pasa los campos intuitivos, que quiere decir. Si
 
 Una ves que se ejecute la accion se puede realizar acciones como seteaar valore a una campo a calcular un campo dinamicamente.
 
-### @api.multi
+### on_change con @api.multi
 
 A diferencia del anterior este decorador nesesita ayuda de la vista. Para su uso, su sintaxis es la siguiente:
 
