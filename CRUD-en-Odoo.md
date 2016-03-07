@@ -38,7 +38,7 @@ Por medio de este método eliminamos registros. La sintaxis para su uso es la si
     auxItemsOrganizerAccount=self.env['gol.item.organizer.account'].search([['idItemOrganizerAccount','=',auxAccount.id]])
     auxItemsOrganizerAccount.unlink()
 
-Como se eviden primero busco el objeto que kiero eliminar. Y a continuacion ejecuto el metodo unlik para borrar su registro.
+Como se eviden primero busco el objeto que quiero eliminar. Y a continuacion ejecuto el metodo unlik para borrar su registro.
 
 ### Ejemplos de Crud en Odoo
 
