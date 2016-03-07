@@ -1,7 +1,7 @@
 
 Se entiene que crud esta conformado por Insert ,Update and Delete
 
-### Insert
+### Crear (Insert)
 
 Para implementar el insert se utiliza la siguiente funcion
 
@@ -28,6 +28,13 @@ por medio del rec se puede acceder a los atributos de un objeto, para lo cual se
 Para completar esto se rebe retornar el rec con todos los cambios que se desseo.
 
 Nota: En este caso para el rec solo cambie el atributo codigo, el resto de atributos que conformana el objeto se insertan sin ningun cambio, de tal manera que solo se cambia lo que se nesesita
+
+
+### Eliminar (Unlink)
+
+Por medio de este método eliminamos registros. La sintaxis para su uso es la siguiente.
+
+
 
 
 
