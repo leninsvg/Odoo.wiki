@@ -1,7 +1,7 @@
 
 Se entiene que crud esta conformado por Insert ,Update and Delete
 
-### Crear (Insert)
+### Crear (Create)
 
 Para implementar el insert se utiliza la siguiente funcion
 
@@ -34,9 +34,11 @@ Nota: En este caso para el rec solo cambie el atributo codigo, el resto de atrib
 
 Por medio de este método eliminamos registros. La sintaxis para su uso es la siguiente.
 
+    auxOrganizerType= self.env['gol.organizer.type'].search([])
+    auxItemsOrganizerAccount=self.env['gol.item.organizer.account'].search([['idItemOrganizerAccount','=',auxAccount.id]])
+    auxItemsOrganizerAccount.unlink()
 
-
-
+Como se eviden primero busco el objeto que kiero eliminar. Y a continuacion ejecuto el metodo unlik para borrar su registro.
 
 ### Ejemplos de Crud en Odoo
 
