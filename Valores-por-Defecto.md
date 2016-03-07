@@ -140,3 +140,49 @@ values['auxItemApportionment']=auxAuxItemApportionment.id
 **Retornamos los registros a la BDD**
 
     return {'value': values, 'domain':domain}
+
+## Valores por defecto One2Many
+
+En el siguiente ejemplo pongo valores por defecto a un campo One2Many
+
+    '''Con esta Funcion pongo valores por defecto el las cuentas de tipo ordenador
+    Esto lo hago con la finalidad que esten listadas todas las cuentas tipo ordenador'''          
+    @api.model
+    def default_get(self, vals):
+        auxOrganizerType= self.env['gol.organizer.type'].search([])
+        listItemOrganizerAccount=[]
+        for item in auxOrganizerType:
+            '''Aqui lleno mi lista con un array para esto adjunte () diciendole a mi lista que lo que
+            ingreso es un array'''
+            listItemOrganizerAccount.append((0,0,{'auxType':item.id}))
+        res = super(GolAccount, self).default_get(vals)      
+        res.update({'itemOrganizerAccount': listItemOrganizerAccount})
+        return res
+
+Primeramente busco lo que quiero llenar osea los valores por defecto que podre. Para esto utiliso:
+
+        auxOrganizerType= self.env['gol.organizer.type'].search([])
+
+Segido de esto me construyo una lista en la cual insertare el arreglo de objetos que pondre por defecto en mi campo One2Many. Para esto utilizare lo siguiente: 
+
+**(0,0,{Values})** : con esto estamos indicando que insertaremos nuevos registros. No se preocupen los 0 son por defecto el primer 0 significa que vamos a insertar, y el segundo que se asigne un id automaticamente.
+
+       for item in auxOrganizerType:
+            '''Aqui lleno mi lista con un array para esto adjunte () diciendole a mi lista que lo que
+            ingreso es un array'''
+            listItemOrganizerAccount.append((0,0,{'auxType':item.id}))
+
+Teniendo en cuenta esto armamos la lista pero ojo aqui tendran un problema ya que una lista no admite datos multiples, es decir de enteros que son los 0 y diccionarios que son {}, Por tal motivo se adjunta una convercion interna en la lista a una rreglo esto lo hago con (). Una ves que tenemos esto ya tendremos una lista con una estructura bien definida.
+
+Una vez que tenemos todo esto es hora de llenar mi elemento, para esto utilizare:
+
+        res = super(GolAccount, self).default_get(vals) 
+
+En esta linea estamos diciendo que estamos trabajando con nuestra clase principal ocea en la que nos encontramos. Si saben algo de programacion sabran para que sirve super. 
+     
+        res.update({'itemOrganizerAccount': listItemOrganizerAccount})
+
+segido de esto con esta linea actulizamos el elemento que querramos inicializar o poner valores por defecto. Y finalmente retornamos un resultado.
+
+        return res
+
