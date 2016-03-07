@@ -159,7 +159,7 @@ En el siguiente ejemplo pongo valores por defecto a un campo One2Many
         res.update({'itemOrganizerAccount': listItemOrganizerAccount})
         return res
 
-Primeramente busco lo que quiero llenar osea los valores por defecto que podre. Para esto utiliso:
+Primeramente busco lo que quiero llenar osea los valores por defecto que pondre. Para esto utilizo:
 
         auxOrganizerType= self.env['gol.organizer.type'].search([])
 
