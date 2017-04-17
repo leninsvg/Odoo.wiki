@@ -22,14 +22,29 @@
 
  `wget -O - https://nightly.odoo.com/odoo.key | apt-key add -`
 
+**Odoo V8**
+
  `echo "deb http://nightly.odoo.com/8.0/nightly/deb/ ./" >> /etc/apt/sources.list`
 
  `apt-get update`
 
  `apt-get install odoo`
 
+ `apt-get install -f
+
+**Odoo V7**
+
+ `echo "deb http://nightly.odoo.com/8.0/nightly/deb/ ./" >> /etc/apt/sources.list`
+
+ `apt-get update` 
+
+ `apt-get install openerp`
+
  `apt-get install -f`
 
+Si sale un error relacionado con el **dpkg-deb** Revisar:
+
+http://wily001.blogspot.com/2010/10/solucion-para-el-subproceso-dpkg-deb.html 
 
 5. Detenemos temporalmente el servicio de Odoo V8
 
