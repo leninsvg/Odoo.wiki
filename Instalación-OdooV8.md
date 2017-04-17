@@ -34,7 +34,7 @@
 
 **Odoo V7**
 
- `echo "deb http://nightly.odoo.com/8.0/nightly/deb/ ./" >> /etc/apt/sources.list`
+ `echo "deb http://nightly.odoo.com/7.0/nightly/deb/ ./" >> /etc/apt/sources.list`
 
  `apt-get update` 
 
