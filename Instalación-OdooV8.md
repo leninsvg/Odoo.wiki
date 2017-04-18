@@ -30,7 +30,7 @@
 
  `apt-get install odoo`
 
- `apt-get install -f
+ `apt-get install -f`
 
 **Odoo V7**
 
