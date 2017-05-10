@@ -5,6 +5,7 @@ Welcome to the Odoo wiki!
       <field name="name">PPLs de CRS(Ilimitado)</field>
       <field name="type">ir.actions.act_window</field>
       <field name="res_model">prison.person</field>
+      <field name="domain">[('location_id','=',False)]</field>
       <field name="view_type">form</field>
       <field name="context">{'bypass': 'bypass_boleta', 'needaction_menu_ref': 'prison_person.menu_prison_juridico_do_list'}</field>
       <field name="view_mode">tree</field>
